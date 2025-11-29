@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maquetación HTML/CSS</title>
+    <style>
+       
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #87CEEB;
+            padding: 40px;
+        }
+
+        /* Contenedor */
+        .container {
+            width: 900px;
+            margin: 0 auto;
+            background-color: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.2);
+        }
+
+      
+        header {
+            background-color: #000;
+            color: white;
+            text-align: center;
+            padding: 30px 0;
+        }
+
+        header h1 {
+            font-size: 2.5rem;
+            font-weight: bold;
+        }
+
+        /* Barra de navegación amarilla */
+        nav {
+            background-color: #ffff00de; 
+            padding: 15px 0;
+            text-align: center;
+            font-weight: bold;
+        }
+
+        nav a {
+            color: #000;
+            text-decoration: none;
+            margin: 0 15px;
+        }
+
+        nav a:hover {
+            text-decoration: underline;
+        }
+
+        
+        main {
+            display: flex;
+        }
+
+        
+        aside {
+            flex: 2;
+            padding: 40px;
+            line-height: 1.8;
+        }
+
+        aside p {
+            margin-bottom: 10px;
+        }
+
+        /* Columna derecha (verde) */
+        section {
+            flex: 1;
+            background-color: #00FF00;
+            padding: 40px;
+            color: #000;
+            line-height: 1.8;
+        }
+
+        section h2 {
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+
+        /* Pie de página negro */
+        footer {
+            background-color: #000;
+            color: white;
+            text-align: center;
+            padding: 20px 0;
+            font-size: 1.1rem;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+
+        <header>
+            <h1>Bienvenidos a Mi Sitio Web</h1>
+        </header>
+
+        <nav>
+            <a href="#">Inicio</a> |
+            <a href="#">Curso HTML</a> |
+            <a href="#">Curso CSS</a>
+        </nav>
+
+        <main>
+            <aside>
+                <p><strong>Elaborado por:</strong> OSWALDO ALBERTO RIVAS ESCOBAR</p>
+                <p><strong>Carnet:</strong> 25-07687-0</p>
+                <p><strong>Facultad:</strong> Ciencias y Tecnología</p>
+                <p><strong>Carrera:</strong> Ingeniería en Tecnología de la Información con Énfasis en Desarrollo Web y Marketing Digital</p>
+                <p><strong>Componente:</strong> Planificación, Maquetación y Diseño Web</p>
+                <P><STRONG>IMAGEN:</STRONG><img src="C:\Users\Usuario2\Documents\PAGINAWEB\8fbcef32110004783ed8de66d72e8022.gif"></P>
+            </aside>
+
+            <section>
+                <h2>RESUMEN</h2>
+                <p>HTML sirve para formar el esqueleto de la web y definir cómo se estructura, CSS se emplea para dar estilo visual y formato a todo lo que vaya a contener.</p>
+            </section>
+        </main>
+
+        <footer>
+            Mi Sitio Web 2025
+        </footer>
+
+    </div>
+
+</body>
+</html>
